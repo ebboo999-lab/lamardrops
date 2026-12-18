@@ -8,24 +8,32 @@
   <meta name="keywords" content="غسيل سيارات صحنايا, غسيل بالبخار, تغيير زيوت, قطرات لامار, مغسلة سيارات">
   <meta name="robots" content="index, follow">
   <meta name="author" content="قطرات لامار">
+  <meta name="theme-color" content="#07111f">
+  <meta name="application-name" content="قطرات لامار">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="قطرات لامار">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ar_LY">
+  <meta property="og:locale" content="ar_SY">
   <meta property="og:title" content="قطرات لامار | غسيل سيارات وعناية متكاملة">
   <meta property="og:description" content="غسيل بالبخار، غسيل شامل وتغيير زيوت في صحنايا - موقف الطيارة - دوار المجلس.">
   <meta property="og:url" content="https://ebboo999-lab.github.io/lamardrops/">
+  <meta property="og:image" content="https://ebboo999-lab.github.io/lamardrops/icons/icon.svg">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://ebboo999-lab.github.io/lamardrops/">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon.svg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
     "name": "قطرات لامار",
     "description": "خدمات غسيل السيارات بالبخار والغسيل الشامل وتغيير الزيوت.",
-    "telephone": "+218985142751",
+    "telephone": "+963985142751",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "صحنايا",
-      "addressCountry": "LY"
+      "addressCountry": "SY"
     },
     "areaServed": "صحنايا",
     "url": "https://ebboo999-lab.github.io/lamardrops/"
@@ -449,7 +457,7 @@
       <div class="nav-links">
         <a href="#services">الخدمات</a>
         <a href="#location">موقعنا</a>
-        <a class="nav-cta" href="https://wa.me/218985142751" target="_blank" rel="noopener">احجز الآن</a>
+        <a class="nav-cta" href="https://wa.me/963985142751" target="_blank" rel="noopener">احجز الآن</a>
         <button class="owner-button" id="openOwnerPanel" type="button">دخول المالك</button>
         <button class="owner-button" id="openEmployeePanel" type="button">دخول الموظف</button>
       </div>
@@ -466,8 +474,9 @@
             نوفر غسيلًا احترافيًا بالبخار، وتغييرًا للزيوت، وحلول عناية متكاملة تحفظ لمعان سيارتك وتمنحك تجربة مريحة من البداية حتى التسليم.
           </p>
           <div class="hero-actions">
-            <a class="primary-btn" href="https://wa.me/218985142751" target="_blank" rel="noopener">احجز عبر واتساب</a>
+            <a class="primary-btn" href="https://wa.me/963985142751" target="_blank" rel="noopener">احجز عبر واتساب</a>
             <a class="secondary-btn" href="#services">استعرض الخدمات</a>
+            <button class="secondary-btn" id="installApp" type="button">تثبيت التطبيق</button>
           </div>
         </div>
 
@@ -533,7 +542,7 @@
               <div>المحتوى متاح للحجز عن طريق واتساب</div>
             </div>
             <br>
-            <a class="primary-btn" href="https://wa.me/218985142751" target="_blank" rel="noopener">إرسال رسالة</a>
+            <a class="primary-btn" href="https://wa.me/963985142751" target="_blank" rel="noopener">إرسال رسالة</a>
           </div>
         </div>
       </div>
@@ -603,7 +612,7 @@
     <div class="container">© 2026 قطرات لامار — عناية فاخرة بسيارتك</div>
   </footer>
 
-  <a class="floating-whatsapp" href="https://wa.me/218985142751" target="_blank" rel="noopener" aria-label="التواصل عبر واتساب">☎</a>
+  <a class="floating-whatsapp" href="https://wa.me/963985142751" target="_blank" rel="noopener" aria-label="التواصل عبر واتساب">☎</a>
 
   <dialog id="ownerDialog" aria-labelledby="ownerDialogTitle">
     <div class="dialog-head">
@@ -941,7 +950,7 @@
         locationList[1].innerHTML = `<div>واتساب: <b dir="ltr">${escapeHtml(data.settings.phone)}</b></div><div>الحجز متاح عبر واتساب والصفحة الإلكترونية</div>`;
       }
 
-      const phoneInternational = data.settings.phone.replace(/^0/, "218");
+      const phoneInternational = data.settings.phone.replace(/^0/, "963");
       document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
         link.href = `https://wa.me/${phoneInternational}`;
       });
@@ -1111,7 +1120,7 @@
           car: form.get("car").trim(),
           plate: form.get("plate").trim(),
           service: form.get("service").trim(),
-          createdAt: new Date().toLocaleDateString("ar-LY")
+          createdAt: new Date().toLocaleDateString("ar-SY")
         });
       }
       saveData();
@@ -1133,7 +1142,7 @@
         time: form.get("time"),
         notes: form.get("notes").trim(),
         status: "بانتظار التأكيد",
-        createdAt: new Date().toLocaleDateString("ar-LY")
+        createdAt: new Date().toLocaleDateString("ar-SY")
       };
       data.bookings.push(booking);
       const existingCustomer = data.customers.find(customer => customer.phone === booking.phone && customer.plate === booking.plate);
@@ -1271,7 +1280,7 @@
           plate,
           car: "",
           service: "",
-          createdAt: new Date().toLocaleDateString("ar-LY")
+          createdAt: new Date().toLocaleDateString("ar-SY")
         };
         data.customers.push(customer);
         saveData();
@@ -1308,7 +1317,7 @@
         quantity: Number(form.get("quantity")),
         notes: form.get("notes").trim(),
         status: "بانتظار الموافقة",
-        createdAt: new Date().toLocaleString("ar-LY")
+        createdAt: new Date().toLocaleString("ar-SY")
       });
       saveData();
       event.currentTarget.reset();
@@ -1335,6 +1344,41 @@
     document.getElementById("customerDate").min = new Date().toISOString().split("T")[0];
     applySettings();
     renderTables();
+
+    let installPrompt;
+    const installButton = document.getElementById("installApp");
+    const isInstalled = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone;
+
+    if (isInstalled) installButton.hidden = true;
+
+    window.addEventListener("beforeinstallprompt", event => {
+      event.preventDefault();
+      installPrompt = event;
+    });
+
+    installButton.addEventListener("click", async () => {
+      if (!installPrompt) {
+        showToast("من قائمة المتصفح اختر «إضافة إلى الشاشة الرئيسية» لتثبيت التطبيق.");
+        return;
+      }
+
+      installPrompt.prompt();
+      await installPrompt.userChoice;
+      installPrompt = null;
+    });
+
+    window.addEventListener("appinstalled", () => {
+      installButton.hidden = true;
+      installPrompt = null;
+    });
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js").catch(error => {
+          console.error("تعذر تسجيل عامل الخدمة:", error);
+        });
+      });
+    }
   </script>
 </body>
 </html>
