@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ebboo999-lab.github.io/lamardrops/sitemap.xml

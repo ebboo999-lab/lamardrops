@@ -4,8 +4,11 @@
     // لمزيد من المعلومات، قم بزيارة: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
+        
+
+
         {
-            "type": "chrome",
+            "type": "pwa-chrome",
             "request": "launch",
             "name": "تشغيل كروم باستخدام المضيف المحلي",
             "url": "http://localhost:8080",
